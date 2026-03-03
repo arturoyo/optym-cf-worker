@@ -1,0 +1,9 @@
+name = "optym-proxy"
+main = "src/index.ts"
+compatibility_date = "2026-03-01"
+
+[vars]
+OPTYM_BASE_URL = "https://api.optym.pro/v1"
+
+# Set OPTYM_API_KEY as a secret:
+#   npx wrangler secret put OPTYM_API_KEY
